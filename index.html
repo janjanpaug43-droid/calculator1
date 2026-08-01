@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=>, initial-scale=1.0" />
+    <title>styles calculator</title>
+
+    <style>
+      body {
+        background-image: url("calc.jpg");
+        background-repeat: no-repeat;
+        background-size: cover;
+        margin: 0px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+      }
+      .calculator {
+        border: none;
+        background-color: rgba(255, 255, 255, 0.285);
+        border-radius: 8px;
+        box-shadow: 1px 1px 5px 1px (rgba(0, 0, 0, 0.5));
+        width: 100%;
+        max-width: 500px;
+        height: 600px;
+        align-items: center;
+        margin: 0 auto;
+        position: block;
+        backdrop-filter: blur(10px);
+        position: relative;
+        top: 5px;
+        
+      }
+
+      .in1 {
+        border:none;
+        font-size: 15px;
+        border-radius: 5px;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        padding: 15px;
+        margin-top: 10px;
+        margin-left: 11px;
+        
+      }
+
+      .but {
+        font-size: 15px;
+        border-radius: 5px;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        padding: 15px;
+        display: flex;
+        position: relative;
+       align-items: left;
+        left: 10px;
+        top: 20px;
+      }
+
+      .items {
+         width:180px;
+    text-align:left;
+    padding:15px;
+    background:#f2f2f2;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+     width: 100%;
+       max-width:450px ;
+       margin-left:10.3px;
+       margin-top: 22px;
+      }
+      .result{
+         display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-top: 5px;
+        
+      }
+
+      .arit{
+        
+        position:relative;
+        left: 150px;
+        bottom: 20px;
+        font-size: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="calculator">
+      <input class="in1" id="num1" placeholder="Number" />
+      <input class="in1" id="num2" placeholder="Number" />
+
+      <button class="but" onclick="add()">all calculator</button>
+      <label class="arit">(+,-,*,/,%)</label>
+
+      <br />
+    <div class="results"></div>
+      <div class="items">
+        <label>Addtion(+)</label>
+        <h2 id="answer">answer</h2>
+        <label>Subtraction(-)</label>
+        <h2 id="answers">answer</h2>
+        <label>Multiplication(*)</label>
+        <h2 id="answers1">answer</h2>
+        <label>Divide(/)</label>
+        <h2 id="answers12">answer</h2>
+        <label>Mudulos(%)</label>
+        <h2 id="answers123">answer</h2>
+      </div>
+    </div>
+  </div>
+  </body>
+  <script>
+    function add() {
+      let a = Number(document.getElementById("num1").value);
+      let b = Number(document.getElementById("num2").value);
+
+      document.getElementById("answer").innerHTML = a + b;
+      document.getElementById("answers").innerHTML = a - b;
+      document.getElementById("answers1").innerHTML = a * b;
+      document.getElementById("answers12").innerHTML = a / b;
+      document.getElementById("answers123").innerHTML = a % b;
+    }
+  </script>
+</html>
